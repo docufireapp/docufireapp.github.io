@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /fai/
+Disallow: /po/
+
+Sitemap: https://docufire.app/sitemap.xml
