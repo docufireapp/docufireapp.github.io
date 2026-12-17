@@ -76,6 +76,9 @@
   .nav-links a.nav-portal:hover { background: rgba(232,67,26,0.12); border-color: var(--fire-bright); }
   .nav-cta { justify-self: end; }
   @media (max-width: 680px) { .nav-links { display: none; } }
+  /* Shown only where the bar has room; the footer carries the same link on smaller screens */
+  .nav-links a.nav-checklist { display: none; }
+  @media (min-width: 1280px) { .nav-links a.nav-checklist { display: inline; } }
   .nav-cta {
     display: inline-flex; align-items: center; gap: 8px;
     background: var(--fire); color: #fff;
@@ -347,6 +350,7 @@
     <a href="samples.html">Sample Reports</a>
     <a href="#pricing">Pricing</a>
     <a href="agencies.html">For Agencies</a>
+    <a href="checklist.html" class="nav-checklist">Free Checklist</a>
     <a href="https://portal.docufire.app" target="_blank" rel="noopener" class="nav-portal">Web Portal · New</a>
   </div>
   <a href="https://apps.apple.com/app/docufire/id6769825319" class="nav-cta">
